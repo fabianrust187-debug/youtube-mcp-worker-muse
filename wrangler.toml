@@ -1,0 +1,15 @@
+name = "youtube-mcp-worker"
+main = "src/index.ts"
+compatibility_date = "2026-12-12"
+compatibility_flags = ["nodejs_compat"]
+
+# Segredos (nunca coloque aqui, use `npx wrangler secret put`):
+#   YOUTUBE_API_KEY   -> chave da YouTube Data API v3 (camada 1, leitura)
+#   MCP_AUTH_TOKEN    -> token Bearer que protege este Worker
+# OAuth opcional (camada 2, publicar/responder/moderar):
+#   YOUTUBE_OAUTH_CLIENT_ID
+#   YOUTUBE_OAUTH_CLIENT_SECRET
+#   YOUTUBE_OAUTH_REFRESH_TOKEN
+
+[observability]
+enabled = true

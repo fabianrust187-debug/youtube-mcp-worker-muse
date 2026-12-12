@@ -1,0 +1,10 @@
+# Exemplo de Custom Connector para o Meta Muse.
+# Troque os placeholders pelos SEUS valores. Nunca compartilhe
+# a URL do seu Worker junto com o token.
+id: "custom.youtube-mcp"
+title: "YouTube MCP"
+description: "Read YouTube channel statistics, videos and comments, and optionally reply and moderate with OAuth."
+url: "https://youtube-mcp-worker.SEU-SUBDOMINIO.workers.dev/mcp"
+auth:
+  type: "bearer"
+  token: "SEU-MCP-AUTH-TOKEN"

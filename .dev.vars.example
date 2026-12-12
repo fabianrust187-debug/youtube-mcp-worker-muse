@@ -1,0 +1,7 @@
+# Copie para .dev.vars (nunca commite o .dev.vars de verdade)
+YOUTUBE_API_KEY="sua-chave-da-youtube-data-api-v3"
+MCP_AUTH_TOKEN="um-token-longo-e-aleatorio"
+# OAuth opcional (camada 2)
+# YOUTUBE_OAUTH_CLIENT_ID=""
+# YOUTUBE_OAUTH_CLIENT_SECRET=""
+# YOUTUBE_OAUTH_REFRESH_TOKEN=""
